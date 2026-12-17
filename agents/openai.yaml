@@ -1,0 +1,4 @@
+interface:
+  display_name: "Relief"
+  short_description: "Animer ses photos dans une page HTML hors ligne"
+  default_prompt: "Utilise $relief pour créer une page animée avec mes photos locales."
